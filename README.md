@@ -1,3 +1,4 @@
+ HEAD
 # Intro to Containers
 
 - [Reading material](intro.md)
@@ -93,3 +94,6 @@
 ## Challenge
 
 - Access our challenge [here](./challenge/README.md)
+
+# Docker Learning
+ 37c17dfb3d937f22d46518b4412556e6c12c043e
